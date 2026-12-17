@@ -1,0 +1,68 @@
+.ligne {   
+    background-color: #ff0000;
+    outline: solid 1px #ffb5b5;
+}
+
+.mligne1{
+    width: 50%;
+}
+.mligne2{
+    width: 100%;
+}
+
+.grille {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: 100vh;
+}
+
+@media screen and (min-width: 768px) {
+  .grille {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .dligne1 {
+    width: 10%;
+    height: 100%;
+}
+
+.dligne2 {
+    width: 20%;
+    height: 100%;
+}
+
+.dligne3 {
+    width: 30%;
+    height: 100%;
+}
+.dligne4 {
+    width: 40%;
+    height: 100%;
+}
+.dligne5 {
+    width: 50%;
+    height: 100%;
+}
+.dligne6 {
+    width: 60%;
+    height: 100%;
+}
+.dligne7 {
+    width: 70%;
+    height: 100%;
+}
+.dligne8 {
+    width: 80%;
+    height: 100%;
+}
+.dligne9 {
+    width: 90%;
+    height: 100%;
+}
+.dligne10 {
+    width: 100%;
+    height: 100%;
+}
+}
