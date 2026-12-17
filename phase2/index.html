@@ -1,266 +1,210 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Annuaire</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="conteiner">
-        <div class="main">
-            <div class="haut">
-                <h1>Annuaire</h1>
-                <p>124 étudiants | 5 promotions</p>
+    <div class="main">
+        <div class="haut">
+            <h1>Annuaire</h1>
+            <p>124 étudiants · 5 promotions</p>
+        </div>
+        <div class="searchbar">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 16 16">
+                <circle cx="7" cy="7" r="5.2"/>
+                <path d="M11 11l3.5 3.5"/>
+            </svg>
+            <input type="search" placeholder="Rechercher un nom..." class="search-input">
+        </div>
+        <div class="pin-mere">
+            <div class="pin pin-actif">Tous</div>
+            <div class="pin">B1</div>
+            <div class="pin">B2</div>
+            <div class="pin">B3</div>
+            <div class="pin">M1</div>
+            <div class="pin">M2</div>
+        </div>
+        <div class="entete-liste">
+            <div>
+                <h2>Tous les étudiants</h2>
+                <p>18 résultats</p>
             </div>
-            <div class="searchbar">
-                <input type="search" placeholder="Rechercher un étudiant" class="search-input">
-            </div>
-            <div class="conteiner-top-main">
-                <div class="conteiner-resultat">
-                    <div class="etudiant">Tous les étudiants</div>
-                    <div>18 résultats</div>
+            <div class="tri">Trier : A → Z</div>
+        </div>
+        <div class="user-mere">
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">LM</div>
+                <div class="user-info">
+                    <div class="user-nom">Léa Martin</div>
+                    <div class="text-promo-user">Promo 2026</div>
                 </div>
-            
-                <div class="tri">Trier A -> Z</div>
-            </div>
-            <div class="pin-mere">
-                <div class="pin pin-tous">Tous</div>
+                <div class="user-pin">B2</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">HB</div>
+                <div class="user-info">
+                    <div class="user-nom">Hugo Bernard</div>
+                    <div class="text-promo-user">Promo 2026</div>
+                </div>
+                <div class="user-pin">B3</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">CP</div>
+                <div class="user-info">
+                    <div class="user-nom">Chloé Petit</div>
+                    <div class="text-promo-user">Promo 2025</div>
+                </div>
+                <div class="user-pin">B2</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">LR</div>
+                <div class="user-info">
+                    <div class="user-nom">Lucas Robert</div>
+                    <div class="text-promo-user">Promo 2027</div>
+                </div>
+                <div class="user-pin">B1</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">MR</div>
+                <div class="user-info">
+                    <div class="user-nom">Manon Richard</div>
+                    <div class="text-promo-user">Promo 2027</div>
+                </div>
+                <div class="user-pin">M1</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">ND</div>
+                <div class="user-info">
+                    <div class="user-nom">Nathan Durand</div>
+                    <div class="text-promo-user">Promo 2026</div>
+                </div>
+                <div class="user-pin">B2</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">CD</div>
+                <div class="user-info">
+                    <div class="user-nom">Camille Dubois</div>
+                    <div class="text-promo-user">Promo 2025</div>
+                </div>
+                <div class="user-pin">B3</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">TM</div>
+                <div class="user-info">
+                    <div class="user-nom">Théo Moreau</div>
+                    <div class="text-promo-user">Promo 2025</div>
+                </div>
+                <div class="user-pin">B3</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">IL</div>
+                <div class="user-info">
+                    <div class="user-nom">Inès Laurent</div>
+                    <div class="text-promo-user">Promo 2026</div>
+                </div>
+                <div class="user-pin">M2</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">LS</div>
+                <div class="user-info">
+                    <div class="user-nom">Louis Simon</div>
+                    <div class="text-promo-user">Promo 2027</div>
+                </div>
+                <div class="user-pin">B1</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">JM</div>
+                <div class="user-info">
+                    <div class="user-nom">Jade Michel</div>
+                    <div class="text-promo-user">Promo 2026</div>
+                </div>
+                <div class="user-pin">B2</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">GL</div>
+                <div class="user-info">
+                    <div class="user-nom">Gabriel Lefebvre</div>
+                    <div class="text-promo-user">Promo 2025</div>
+                </div>
+                <div class="user-pin">M1</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">EL</div>
+                <div class="user-info">
+                    <div class="user-nom">Emma Leroy</div>
+                    <div class="text-promo-user">Promo 2026</div>
+                </div>
+                <div class="user-pin">B3</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">AR</div>
+                <div class="user-info">
+                    <div class="user-nom">Adam Roux</div>
+                    <div class="text-promo-user">Promo 2027</div>
+                </div>
+                <div class="user-pin">B1</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">ZD</div>
+                <div class="user-info">
+                    <div class="user-nom">Zoé David</div>
+                    <div class="text-promo-user">Promo 2025</div>
+                </div>
+                <div class="user-pin">M2</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">RB</div>
+                <div class="user-info">
+                    <div class="user-nom">Raphaël Bertrand</div>
+                    <div class="text-promo-user">Promo 2026</div>
+                </div>
+                <div class="user-pin">B2</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">AM</div>
+                <div class="user-info">
+                    <div class="user-nom">Alice Morel</div>
+                    <div class="text-promo-user">Promo 2027</div>
+                </div>
+                <div class="user-pin">M1</div>
+            </a>
+            <a class="user" href="page-profil.html">
+                <div class="user-photo">JF</div>
+                <div class="user-info">
+                    <div class="user-nom">Jules Fournier</div>
+                    <div class="text-promo-user">Promo 2025</div>
+                </div>
+                <div class="user-pin">B3</div>
+            </a>
+        </div>
+    </div>
+
+    <div class="contenair-blue">
+        <div class="conteiner-haut">
+            <h1>Annuaire</h1>
+            <p>124 étudiants · 5 promotions</p>
+        </div>
+        <div class="searchbar-pc">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 16 16">
+                <circle cx="7" cy="7" r="5.2"/>
+                <path d="M11 11l3.5 3.5"/>
+            </svg>
+            <input type="search" placeholder="Rechercher un nom..." class="search-input">
+        </div>
+        <div class="conteiner-bas">
+            <div class="text-promotions">PROMOTIONS</div>
+            <div class="pin-mere-pc">
+                <div class="pin pin-actif">Tous</div>
                 <div class="pin">B1</div>
                 <div class="pin">B2</div>
                 <div class="pin">B3</div>
                 <div class="pin">M1</div>
                 <div class="pin">M2</div>
-            </div>
-            <div class="pin-classe">
-                    <div class="pin-mere">
-                        <div class="pin pin-tous">Epsi</div>
-                        <div class="pin">Sup De Com</div>
-                        <div class="pin">ESGI</div>
-                        <div class="pin">IDRAC</div>
-                    </div>
-                </div>
-            <div class="user-mere">
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-                <a class="user" href="page-profil.html">
-                    <div class="user-left">
-                        <div class="user-photo">
-                            JD
-                        </div>
-                        <div class="user-info">
-                            <div>John Doe</div>
-                            <div class="text-promo-user">Promo 2026</div>
-                        </div>
-                    </div>
-                    <div class="conteiner-pin">
-                        <div class="user-pin">
-                            B1
-                        </div>
-                        <div class="user-pin">
-                            EPSI
-                        </div>
-                    </div>
-                </a>
-            </div> 
-        </div>               
-        <!-- PC -->
-        <div class="contenair-blue">
-            <div class="conteiner-haut">
-                <h1>Annuaire</h1>
-                <p>124 étudiants | 5 promotions</p>
-            </div>
-            <div class="searchbar-pc">
-                <input type="search" placeholder="Rechercher un étudiant" class="search-input">
-            </div>
-            <div class="conteiner-bas">
-                <div class="text-promotions">PROMOTIONS</div>
-                <div class="pin-mere-pc">
-                    <div class="pin pin-tous">Tous</div>
-                    <div class="pin pin-pc">B1</div>
-                    <div class="pin pin-pc">B2</div>
-                    <div class="pin pin-pc">B3</div>
-                    <div class="pin pin-pc">M1</div>
-                    <div class="pin pin-pc">M2</div>
-                </div>
-                <div class="pin-classe">
-                    <div class="text-classe">CLASSE</div>
-                    <div class="pin-mere-pc">
-                        <div class="pin pin-tous">Epsi</div>
-                        <div class="pin pin-pc">Sup De Com</div>
-                        <div class="pin pin-pc">ESGI</div>
-                        <div class="pin pin-pc">IDRAC</div>
-                    </div>
-                </div>
+                <div class="pin">Ecole 1</div>
+                <div class="pin">Ecole 2</div>
             </div>
         </div>
     </div>
