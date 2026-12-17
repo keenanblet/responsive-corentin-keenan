@@ -54,6 +54,14 @@ body{
 
 }
 
+.promo.ecole{
+    width: auto;
+    padding: 3px 8px;
+    white-space: nowrap;
+    background-color: #ECE9FF;
+    color: #5B4BDB;
+}
+
 .annee-promo{
     color: #6E6A80;
 
@@ -308,6 +316,10 @@ a{
         font-weight: 600;
     }
 
+    .text-ecoles {
+        margin-top: 18px;
+    }
+
     .pin-mere-pc {
         display: flex;
         flex-wrap: wrap;
@@ -409,7 +421,7 @@ a{
     }
 
     .promo.ecole {
-        display: flex;
+        padding: 2px 7px;
     }
 
     .actions.pc {

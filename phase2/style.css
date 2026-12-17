@@ -125,12 +125,26 @@ h1 {
     font-size: 11px;
 }
 
+.user-pins {
+    display: flex;
+    flex-shrink: 0;
+    gap: 4px;
+}
+
 .user-pin {
-    padding: 3px 8px;
-    border-radius: 999px;
-    background-color: #FFE9E2;
-    color: #E8573A;
-    font-size: 10px;
+    padding: 5px 10px;
+    border: 1px solid #E7E2D8;
+    border-radius: 25px;
+    background-color: #5B4BDB;
+    color: #ffffff;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.pin-sep {
+    flex-shrink: 0;
+    width: 1px;
+    background-color: #D8D2C4;
 }
 
 /* Visible seulement sur PC */
@@ -178,26 +192,27 @@ h1 {
     }
 
     .user-mere {
-        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 12px;
     }
 
     .user {
         gap: 10px;
-        padding: 10px;
+        padding: 20px 14px;
     }
 
     .user-photo {
-        width: 32px;
-        height: 32px;
-        font-size: 11px;
+        width: 44px;
+        height: 44px;
+        font-size: 13px;
     }
 
     .user-nom {
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .text-promo-user {
-        font-size: 10px;
+        font-size: 11px;
     }
 
     /* Barre bleue */
@@ -256,6 +271,10 @@ h1 {
     .text-promotions {
         margin-bottom: 8px;
         font-weight: 600;
+    }
+
+    .text-ecoles {
+        margin-top: 18px;
     }
 
     .pin-mere-pc {
